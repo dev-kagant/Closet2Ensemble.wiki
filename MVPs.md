@@ -12,12 +12,13 @@
 #### Can edit an item
 
 ### Users
+#### Can view and item
 #### Can plan an outfit
 #### Can manage items
 #### Can follow friends closets
 
-### Bonuses
-#### Can borrow from a friends closet
-#### Can see stats on closet items
-#### Can thrift items
+## Bonuses
+### Can borrow from a friends closet
+### Can see stats on closet items
+### Can thrift items
 
